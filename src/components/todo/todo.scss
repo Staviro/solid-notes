@@ -1,0 +1,26 @@
+.todo-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  align-items: start;
+
+  @media screen and (max-width: 767px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media screen and (max-width: 516px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.empty {
+  padding: 32px;
+  border-radius: 32px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  gap: 16px;
+}

@@ -1,0 +1,22 @@
+@use "../../assets/css/variables" as *;
+
+footer {
+  background-color: $color-primary;
+  color: white;
+}
+
+.footer-content {
+  padding: 64px 16px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+  padding: 8px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-link {
+  color: white;
+}

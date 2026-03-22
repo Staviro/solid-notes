@@ -1,0 +1,18 @@
+.banner-content {
+  text-align: center;
+  padding: 64px 16px;
+  max-width: 512px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.banner-title {
+  font-size: 3rem;
+  font-weight: bolder;
+}
+
+.banner {
+  background: white;
+}

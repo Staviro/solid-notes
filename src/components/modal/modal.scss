@@ -1,0 +1,47 @@
+.modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  position: fixed;
+  z-index: 7;
+  height: 100dvh;
+  width: 100dvw;
+  background-color: rgba(black, 60%);
+  box-sizing: border-box;
+}
+
+.modal-content {
+  max-width: 512px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: white;
+  border-radius: 12px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  img {
+    cursor: pointer;
+  }
+}
+
+.modal-body {
+  padding: 16px;
+  overflow-y: auto;
+  max-height: calc(100dvh - 212px);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 16px;
+  gap: 12px;
+}

@@ -1,0 +1,48 @@
+@use "./variables" as *;
+
+.btn {
+  width: fit-content;
+  padding: 12px 20px;
+  color: white;
+  background-color: $color-primary;
+  border-radius: 32px;
+  outline: none;
+  border: 2px solid $color-primary;
+  cursor: pointer;
+
+  &:is(:focus, :hover, :active) {
+    background-color: transparent;
+    color: $color-primary;
+  }
+}
+
+.btn-white {
+  color: black;
+  background-color: white;
+  border-color: white;
+  cursor: pointer;
+
+  &:is(:focus, :hover, :active) {
+    background-color: rgba(black, 5%);
+    color: black;
+  }
+}
+
+.btn-with-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 12px 24px;
+
+  &:is(:focus, :hover, :active) {
+    .invert {
+      filter: invert(0);
+    }
+  }
+}
+
+.btn-modal {
+  border-radius: 8px;
+}

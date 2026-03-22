@@ -1,0 +1,54 @@
+@use "../../assets/css/variables" as *;
+.todo-item {
+  padding: 24px;
+  border-radius: 32px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 4px 16px rgba(black, 5%);
+}
+
+.todo-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  gap: 12px;
+  font-weight: 600;
+  color: $color-primary;
+}
+
+.todo-item-desc {
+  font-size: 14px;
+  color: #666;
+}
+
+.todo-item-date {
+  background: linear-gradient(34deg, $color-tertiary, $color-primary);
+  color: white;
+  width: fit-content;
+  padding: 8px 16px;
+  border-radius: 32px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.todo-item-icon {
+  height: 32px;
+  width: 32px;
+  border-radius: 32px;
+  background-color: $color-secondary;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  &:hover {
+    scale: 1.25;
+  }
+
+  img {
+    display: flex;
+  }
+}

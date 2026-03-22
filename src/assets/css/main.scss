@@ -1,0 +1,109 @@
+@forward "./button.scss";
+@forward "./form.scss";
+@use "./variables" as *;
+
+@each $name, $size in $sizes {
+  .p-#{$name} {
+    padding: $size !important;
+  }
+
+  .g-#{$name} {
+    gap: $size !important;
+  }
+
+  .m-#{$name} {
+    margin: $size !important;
+  }
+
+  .px-#{$name} {
+    padding-left: $size !important;
+    padding-right: $size !important;
+  }
+
+  .py-#{$name} {
+    padding-top: $size !important;
+    padding-bottom: $size !important;
+  }
+
+  .mx-#{$name} {
+    margin-left: $size !important;
+    margin-right: $size !important;
+  }
+
+  .my-#{$name} {
+    margin-top: $size !important;
+    margin-bottom: $size !important;
+  }
+}
+
+@font-face {
+  font-family: "primary";
+  src: url("../fonts/DMSans-VariableFont_opsz\,wght.ttf");
+}
+
+html,
+body {
+  font-family: "primary";
+  margin: 0;
+  font-size: 16px;
+  background: #f1fff1;
+}
+
+button,
+select,
+option,
+textarea,
+input {
+  font-family: "primary";
+  font-size: 16px;
+}
+
+.container {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.color-primary {
+  color: $color-primary;
+}
+
+.color-secondary {
+  color: $color-secondary;
+}
+
+.color-tertiary {
+  color: $color-tertiary;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.invert {
+  filter: invert(1);
+}
+
+.section {
+  padding: 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-header {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.flex {
+  display: flex;
+}
+
+.align-center {
+  align-items: center;
+}
